@@ -1,4 +1,4 @@
-# Project Name
+# Edulocate
 
 A web application currently under development.
 
